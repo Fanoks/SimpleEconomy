@@ -1,0 +1,11 @@
+{
+  "id": "mine_iron_ore",
+  "category": "mining",
+  "type": "mine_block",
+  "blocks": [
+    "minecraft:iron_ore",
+    "minecraft:deepslate_iron_ore"
+  ],
+  "target": 12,
+  "reward": 45
+}

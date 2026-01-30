@@ -1,0 +1,8 @@
+{
+  "id": "kill_hostile",
+  "category": "combat",
+  "type": "kill_entity",
+  "monster_only": true,
+  "target": 10,
+  "reward": 50
+}

@@ -1,0 +1,8 @@
+{
+  "id": "mine_ores",
+  "category": "mining",
+  "type": "mine_block",
+  "block_tag": "c:ores",
+  "target": 32,
+  "reward": 40
+}

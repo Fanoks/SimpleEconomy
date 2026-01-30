@@ -1,0 +1,7 @@
+{
+  "id": "craft_items",
+  "category": "crafting_building",
+  "type": "craft_item",
+  "target": 64,
+  "reward": 35
+}

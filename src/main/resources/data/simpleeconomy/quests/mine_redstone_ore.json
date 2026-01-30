@@ -1,0 +1,11 @@
+{
+  "id": "mine_redstone_ore",
+  "category": "mining",
+  "type": "mine_block",
+  "blocks": [
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore"
+  ],
+  "target": 16,
+  "reward": 55
+}

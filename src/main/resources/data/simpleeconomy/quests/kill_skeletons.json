@@ -1,0 +1,8 @@
+{
+  "id": "kill_skeletons",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:skeleton",
+  "target": 5,
+  "reward": 40
+}

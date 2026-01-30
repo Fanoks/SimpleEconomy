@@ -1,0 +1,7 @@
+{
+  "id": "play_time",
+  "category": "time",
+  "type": "play_time",
+  "target": 600,
+  "reward": 25
+}

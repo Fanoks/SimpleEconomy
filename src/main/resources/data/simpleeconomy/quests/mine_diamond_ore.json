@@ -1,0 +1,11 @@
+{
+  "id": "mine_diamond_ore",
+  "category": "mining",
+  "type": "mine_block",
+  "blocks": [
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_diamond_ore"
+  ],
+  "target": 6,
+  "reward": 120
+}

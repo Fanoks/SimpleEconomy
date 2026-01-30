@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "type": "directory",
+      "source": "entity/market",
+      "prefix": "entity/market/"
+    },
+    {
+      "type": "single",
+      "resource": "simpleeconomy:item/coin"
+    },
+    {
+      "type": "single",
+      "resource": "minecraft:item/filled_map"
+    }
+  ]
+}

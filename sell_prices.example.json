@@ -1,0 +1,24 @@
+{
+  "minecraft:cobblestone": 1,
+  "minecraft:stone": 1,
+  "minecraft:coal": 3,
+  "minecraft:iron_ingot": 10,
+  "minecraft:gold_ingot": 20,
+  "minecraft:diamond": 250,
+  "minecraft:emerald": 200,
+  "minecraft:ancient_debris": 500,
+  "minecraft:netherite_scrap": 600,
+
+  "minecraft:potato": {
+    "unit": 0,
+    "bundles": [
+      { "count": 64, "price": 10 }
+    ]
+  },
+
+  "minecraft:wheat": 2,
+  "minecraft:bread": 6,
+
+  "minecraft:oak_log": 2,
+  "minecraft:oak_planks": 1
+}

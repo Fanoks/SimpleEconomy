@@ -1,0 +1,63 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "minecraft:block/stone",
+    "base": "minecraft:block/stone",
+    "sign": "minecraft:block/oak_planks",
+    "button": "minecraft:block/spruce_planks"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [0, 0, 0],
+      "to": [16, 2, 16],
+      "faces": {
+        "down":  { "texture": "#base" },
+        "up":    { "texture": "#base" },
+        "north": { "texture": "#base" },
+        "south": { "texture": "#base" },
+        "west":  { "texture": "#base" },
+        "east":  { "texture": "#base" }
+      }
+    },
+    {
+      "name": "sign_plate",
+      "from": [2, 4, 14],
+      "to": [14, 12, 15],
+      "faces": {
+        "down":  { "texture": "#sign" },
+        "up":    { "texture": "#sign" },
+        "north": { "texture": "#sign" },
+        "south": { "texture": "#sign" },
+        "west":  { "texture": "#sign" },
+        "east":  { "texture": "#sign" }
+      }
+    },
+    {
+      "name": "sign_post",
+      "from": [7, 2, 14.25],
+      "to": [9, 4, 14.75],
+      "faces": {
+        "down":  { "texture": "#sign" },
+        "up":    { "texture": "#sign" },
+        "north": { "texture": "#sign" },
+        "south": { "texture": "#sign" },
+        "west":  { "texture": "#sign" },
+        "east":  { "texture": "#sign" }
+      }
+    },
+    {
+      "name": "button_pressed",
+      "from": [6, 7, 15],
+      "to": [10, 9, 15.5],
+      "faces": {
+        "down":  { "texture": "#button" },
+        "up":    { "texture": "#button" },
+        "north": { "texture": "#button" },
+        "south": { "texture": "#button" },
+        "west":  { "texture": "#button" },
+        "east":  { "texture": "#button" }
+      }
+    }
+  ]
+}

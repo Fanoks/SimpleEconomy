@@ -1,0 +1,11 @@
+{
+  "id": "place_obsidian",
+  "category": "crafting_building",
+  "type": "place_block",
+  "blocks": [
+    "minecraft:obsidian"
+  ],
+  "target": 16,
+  "reward": 350,
+  "rarity": "rare"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "craft_golden_apples",
+  "category": "crafting_building",
+  "type": "craft_item",
+  "item": "minecraft:golden_apple",
+  "target": 4,
+  "reward": 400,
+  "rarity": "rare"
+}

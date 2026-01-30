@@ -1,0 +1,27 @@
+{
+  "minecraft:coal": 3,
+  "minecraft:cobblestone": 1,
+  "minecraft:copper_ingot": 5,
+  "minecraft:diamond": 250,
+  "minecraft:diamond_block": 2250,
+  "minecraft:emerald": 200,
+  "minecraft:emerald_block": 1800,
+  "minecraft:gold_ingot": 20,
+  "minecraft:gold_block": 180,
+  "minecraft:iron_ingot": 10,
+  "minecraft:iron_block": 90,
+  "minecraft:lapis_lazuli": 8,
+  "minecraft:lapis_block": 72,
+  "minecraft:nether_quartz": 4,
+  "minecraft:redstone": 2,
+  "minecraft:amethyst_shard": 6,
+
+  "minecraft:oak_log": 2,
+  "minecraft:oak_planks": 1,
+  "minecraft:stick": 1,
+
+  "minecraft:wheat": 2,
+  "minecraft:bread": 6,
+  "minecraft:carrot": 2,
+  "minecraft:potato": 2
+}

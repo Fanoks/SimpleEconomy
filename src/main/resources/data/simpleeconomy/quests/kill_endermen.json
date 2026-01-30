@@ -1,0 +1,8 @@
+{
+  "id": "kill_endermen",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:enderman",
+  "target": 3,
+  "reward": 80
+}

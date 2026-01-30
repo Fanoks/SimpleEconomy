@@ -1,0 +1,11 @@
+{
+  "id": "place_torches",
+  "category": "crafting_building",
+  "type": "place_block",
+  "blocks": [
+    "minecraft:torch",
+    "minecraft:wall_torch"
+  ],
+  "target": 32,
+  "reward": 25
+}

@@ -1,0 +1,12 @@
+{
+  "category": "mining",
+  "quests": [
+    "mine_ores",
+    "mine_iron_ore",
+    "mine_diamond_ore",
+    "mine_coal_ore",
+    "mine_gold_ore",
+    "mine_redstone_ore",
+    "mine_ancient_debris"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "craft_torches",
+  "category": "crafting_building",
+  "type": "craft_item",
+  "item": "minecraft:torch",
+  "target": 32,
+  "reward": 30
+}

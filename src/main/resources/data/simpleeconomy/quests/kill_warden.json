@@ -1,0 +1,9 @@
+{
+  "id": "kill_warden",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:warden",
+  "target": 1,
+  "reward": 1200,
+  "rarity": "epic"
+}

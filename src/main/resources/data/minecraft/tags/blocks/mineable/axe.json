@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "simpleeconomy:market",
+    "simpleeconomy:payment_button",
+    "simpleeconomy:sell_chest"
+  ]
+}

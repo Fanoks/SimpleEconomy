@@ -1,0 +1,13 @@
+{
+  "category": "combat",
+  "quests": [
+    "kill_hostile",
+    "kill_skeletons",
+    "kill_zombies",
+    "kill_creepers",
+    "kill_spiders",
+    "kill_endermen",
+    "kill_wither_skeletons",
+    "kill_warden"
+  ]
+}

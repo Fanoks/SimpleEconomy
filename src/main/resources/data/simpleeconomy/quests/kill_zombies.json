@@ -1,0 +1,8 @@
+{
+  "id": "kill_zombies",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:zombie",
+  "target": 8,
+  "reward": 35
+}

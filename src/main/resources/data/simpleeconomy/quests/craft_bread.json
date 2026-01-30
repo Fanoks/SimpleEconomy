@@ -1,0 +1,8 @@
+{
+  "id": "craft_bread",
+  "category": "crafting_building",
+  "type": "craft_item",
+  "item": "minecraft:bread",
+  "target": 16,
+  "reward": 28
+}

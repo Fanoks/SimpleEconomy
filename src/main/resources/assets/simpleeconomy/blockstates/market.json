@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "simpleeconomy:block/market"
+    },
+    "facing=south": {
+      "model": "simpleeconomy:block/market",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "simpleeconomy:block/market",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "simpleeconomy:block/market",
+      "y": 270
+    }
+  }
+}

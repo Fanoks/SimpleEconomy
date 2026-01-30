@@ -1,0 +1,7 @@
+{
+  "id": "place_blocks",
+  "category": "crafting_building",
+  "type": "place_block",
+  "target": 128,
+  "reward": 30
+}

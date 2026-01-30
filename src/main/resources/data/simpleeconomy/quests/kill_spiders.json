@@ -1,0 +1,8 @@
+{
+  "id": "kill_spiders",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:spider",
+  "target": 6,
+  "reward": 35
+}

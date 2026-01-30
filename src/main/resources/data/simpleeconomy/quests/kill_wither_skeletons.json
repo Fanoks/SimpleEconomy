@@ -1,0 +1,9 @@
+{
+  "id": "kill_wither_skeletons",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:wither_skeleton",
+  "target": 6,
+  "reward": 250,
+  "rarity": "rare"
+}

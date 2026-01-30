@@ -1,0 +1,12 @@
+{
+  "id": "mine_gold_ore",
+  "category": "mining",
+  "type": "mine_block",
+  "blocks": [
+    "minecraft:gold_ore",
+    "minecraft:deepslate_gold_ore",
+    "minecraft:nether_gold_ore"
+  ],
+  "target": 10,
+  "reward": 70
+}

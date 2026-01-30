@@ -1,0 +1,8 @@
+{
+  "id": "craft_chests",
+  "category": "crafting_building",
+  "type": "craft_item",
+  "item": "minecraft:chest",
+  "target": 8,
+  "reward": 40
+}

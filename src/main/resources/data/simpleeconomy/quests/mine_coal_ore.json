@@ -1,0 +1,11 @@
+{
+  "id": "mine_coal_ore",
+  "category": "mining",
+  "type": "mine_block",
+  "blocks": [
+    "minecraft:coal_ore",
+    "minecraft:deepslate_coal_ore"
+  ],
+  "target": 24,
+  "reward": 30
+}

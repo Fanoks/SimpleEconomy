@@ -1,0 +1,8 @@
+{
+  "id": "craft_sticks",
+  "category": "crafting_building",
+  "type": "craft_item",
+  "item": "minecraft:stick",
+  "target": 32,
+  "reward": 25
+}

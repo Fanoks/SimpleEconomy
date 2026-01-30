@@ -1,0 +1,8 @@
+{
+  "id": "kill_creepers",
+  "category": "combat",
+  "type": "kill_entity",
+  "entity": "minecraft:creeper",
+  "target": 3,
+  "reward": 60
+}

@@ -1,0 +1,14 @@
+{
+  "category": "crafting_building",
+  "quests": [
+    "place_blocks",
+    "place_torches",
+    "place_obsidian",
+    "craft_items",
+    "craft_sticks",
+    "craft_torches",
+    "craft_chests",
+    "craft_bread",
+    "craft_golden_apples"
+  ]
+}

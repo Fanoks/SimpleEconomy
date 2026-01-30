@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "P#P",
+    " P "
+  ],
+  "key": {
+    "#": { "item": "simpleeconomy:coin" },
+    "P": { "tag": "minecraft:planks" }
+  },
+  "result": {
+    "item": "simpleeconomy:market",
+    "count": 1
+  }
+}

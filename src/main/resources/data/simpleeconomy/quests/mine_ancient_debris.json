@@ -1,0 +1,11 @@
+{
+  "id": "mine_ancient_debris",
+  "category": "mining",
+  "type": "mine_block",
+  "blocks": [
+    "minecraft:ancient_debris"
+  ],
+  "target": 3,
+  "reward": 900,
+  "rarity": "epic"
+}
