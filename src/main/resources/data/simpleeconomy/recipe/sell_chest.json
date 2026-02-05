@@ -7,10 +7,10 @@
   ],
   "key": {
     "P": { "tag": "minecraft:planks" },
-    "C": { "item": "minecraft:chest" }
+    "C": { "item": "simpleeconomy:coin" }
   },
   "result": {
-    "item": "simpleeconomy:sell_chest",
+    "id": "simpleeconomy:sell_chest",
     "count": 1
   }
 }

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "tag": "minecraft:planks" },
+    { "item": "simpleeconomy:coin" }
+  ],
+  "result": {
+    "id": "simpleeconomy:payment_button",
+    "count": 1
+  }
+}

@@ -99,7 +99,10 @@ public class MarketScreen extends AbstractContainerScreen<MarketMenu> {
 
     @Override
     public void render(@NotNull GuiGraphics g, int mouseX, int mouseY, float partialTick) {
+        renderBackground(g, mouseX, mouseY, partialTick);
         super.render(g, mouseX, mouseY, partialTick);
+        // Vanilla slot tooltips (item name, etc.).
+        renderTooltip(g, mouseX, mouseY);
         // Draw our custom tooltips last so they are visible above slots/widgets.
         renderOverlayTooltip(g, mouseX, mouseY);
     }

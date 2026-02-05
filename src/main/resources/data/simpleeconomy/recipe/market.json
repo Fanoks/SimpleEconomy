@@ -1,7 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "   ",
     "P#P",
     " P "
   ],
@@ -10,7 +9,7 @@
     "P": { "tag": "minecraft:planks" }
   },
   "result": {
-    "item": "simpleeconomy:market",
+    "id": "simpleeconomy:market",
     "count": 1
   }
 }

@@ -2,7 +2,7 @@
 
 Lightweight economy mod with coins, `/eco` commands, and data-driven quests.
 
-Current version: 0.9.0
+Current version: 0.9.2
 
 Release checklist
 ================
@@ -18,7 +18,7 @@ Release checklist
 
 For example:
 
-- `build/libs/simpleeconomy-0.9.0.jar`
+- `build/libs/simpleeconomy-0.9.2.jar`
 
 3) Put the jar into your instance/server `mods/` folder.
 
